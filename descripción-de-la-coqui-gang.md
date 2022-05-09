@@ -1,0 +1,1 @@
+Weon la coqui se especializa en el proceso de memes y el doxeo principalmente el waton culiao de ꧁༺ 𝓱𝓸𝓶𝓮𝓻𝓸 𝓪𝓵𝓵𝓮𝓻 ༻꧂(gordo-kun) le da rol de adim a cualquiera y lo que quieren lo mejor para el sever como el ruso solo mod ahí vez los métodos de corrupción por los cuales pasa el server, pero también hay otro factor la camarería que se lleva en el server
